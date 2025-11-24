@@ -1,0 +1,3 @@
+This is not a JSON string.
+It contains plain text without any JSON structure.
+There are no key-value pairs, arrays, or objects.
